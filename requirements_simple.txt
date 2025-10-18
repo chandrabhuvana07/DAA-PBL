@@ -1,0 +1,14 @@
+# Smart Signal Optimizer - Integrated App Requirements
+# Install with: pip install -r requirements_simple.txt
+
+flask==2.3.3
+flask-socketio==5.3.6
+paho-mqtt==1.6.1
+numpy==1.24.3
+requests==2.31.0
+
+# Optional - for Redis support (recommended)
+redis==5.0.1
+
+# Optional - for better performance
+eventlet==0.33.3
